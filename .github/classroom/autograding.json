@@ -1,0 +1,84 @@
+{
+  "tests": [
+    {
+      "name": "Ejercicio 0: Calculator (15 pts)",
+      "setup": "composer install --no-interaction --prefer-dist --optimize-autoloader",
+      "run": "./vendor/bin/phpunit tests/CalculatorTest.php --testdox",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 15
+    },
+    {
+      "name": "Ejercicio 1: Type Identifier (10 pts)",
+      "setup": "",
+      "run": "./vendor/bin/phpunit tests/TypeIdentifierTest.php --testdox",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Ejercicio 2: Type Checker (20 pts)",
+      "setup": "",
+      "run": "./vendor/bin/phpunit tests/TypeCheckerTest.php --testdox",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 20
+    },
+    {
+      "name": "Ejercicio 3: Type Converter (20 pts)",
+      "setup": "",
+      "run": "./vendor/bin/phpunit tests/TypeConverterTest.php --testdox",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 20
+    },
+    {
+      "name": "Ejercicio 4: Mixed Array Creator (10 pts)",
+      "setup": "",
+      "run": "./vendor/bin/phpunit tests/MixedArrayCreatorTest.php --testdox",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Ejercicio 5: State Checker (10 pts)",
+      "setup": "",
+      "run": "./vendor/bin/phpunit tests/StateCheckerTest.php --testdox",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Ejercicio 6: Comparator (10 pts)",
+      "setup": "",
+      "run": "./vendor/bin/phpunit tests/ComparatorTest.php --testdox",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Ejercicio 7: Debugger (5 pts)",
+      "setup": "",
+      "run": "./vendor/bin/phpunit tests/DebuggerTest.php --testdox",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 5
+    }
+  ]
+}
